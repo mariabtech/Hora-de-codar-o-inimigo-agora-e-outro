@@ -16,7 +16,3 @@ Repositório desenvolvido para armazenar os exercícios da atividade "O Inimigo 
 ## Linguagem utilizada
 
 Java
-
-## Ferramenta
-
-Visual Studio Code (VS Code)
